@@ -78,9 +78,9 @@ WSGI_APPLICATION = "csv_to_api.wsgi.application"
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.mysql",
-        "NAME": "gi_corp",
-        "USER": "root",
-        "PASSWORD": "135802",
+        "NAME": "gi_corp_db",
+        "USER": "gi_corp_user",
+        "PASSWORD": "GiCorp@2025",
         "HOST": "127.0.0.1",
         "PORT": "3306",
     }
